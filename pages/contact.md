@@ -15,13 +15,6 @@
 
 I'm open to internship opportunities, graduate roles and collaborations in software development and applied AI.
 
-<p align="center">
-  <a href="https://iamaaryeshn.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/aaryesh-namdeo-29294a1b4"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:aaryesh364@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
-
 | Channel | Details |
 | :--- | :--- |
 | Email | [aaryesh364@gmail.com](mailto:aaryesh364@gmail.com) |
@@ -29,3 +22,12 @@ I'm open to internship opportunities, graduate roles and collaborations in softw
 | GitHub | [@iamaaryesh-n](https://github.com/iamaaryesh-n) |
 | Portfolio | [iamaaryeshn.vercel.app](https://iamaaryeshn.vercel.app) |
 | Location | Indore, Madhya Pradesh, India |
+
+<p align="center">
+  <a href="https://iamaaryeshn.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/aaryesh-namdeo-29294a1b4"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:aaryesh364@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+
+
